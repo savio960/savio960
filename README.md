@@ -1,39 +1,44 @@
-### 👤 Savio Rosa
+# Olá, eu sou o Savio 
 
-**Cursando Engenharia de Energia na UFPA, e Analise e Desenvolvimento de Sistemas na UNAMA**
+Estudante de **Engenharia de Energia (UFPA)** e **Análise e Desenvolvimento de Sistemas (UNAMA)**, focado em construir soluções práticas com **automação, desenvolvimento web e hardware**.
 
-Me chamo Savio Augusto, sou natural de Belém, Pará. Atualmente, estou cursando Engenharia de Energia na **UFPA** (Universidade Federal do Pará) e Analise e Desenvolvimento de Sistemas na **UNAMA** (Universidade da Amazônia).
+Gosto de tirar ideias do papel — seja um script em Python para eliminar trabalho repetitivo, uma vitrine web sob medida ou um protótipo físico com microcontroladores.
 
-Sou apaixonado por inovação no setor elétrico e compartilho meu aprendizado sobre **Energias Renováveis**, **Hidrogênio Verde** e **Ciência de Dados** no meu LinkedIn. Meu foco é unir a engenharia tradicional com tecnologias como Python e IoT para criar soluções sustentáveis.
+---
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/savio-rosa" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a>
-  <a href="mailto:savio.augn@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
-  </a>
-</p>
+### 🚀 Projetos em destaque
 
-### 🛠️ Linguagens e Tecnologias
+| Projeto | O que resolve | Tecnologias |
+| :--- | :--- | :--- |
+| **[Digitador Automático de Áudio](./ditado-ingles)** | Captura e transcreve áudio reproduzido no Windows diretamente em campos de texto (sem salvar ou enviar arquivos), usando modelo local `faster-whisper`. Criado para agilizar exercícios de ditado em inglês. | `Python` `faster-whisper` `Automação` |
+| **[Monitor de Nível de Caixa d'Água](./automacao-caixa-dagua)** | Protótipo de monitoramento automático de nível de água utilizando chaves-boia e microcontrolador para alertas locais e controle do sistema doméstico. | `Arduino` `ESP8266` `IoT` |
+| **[Garimpo Certo](./garimpo-certo)** | Vitrine estática hospedada no GitHub para curadoria e divulgação organizada de produtos de marketplaces. | `HTML` `CSS` `GitHub Pages` |
 
-<div style="display: inline_block">
-  <img align="center" alt="Savio-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Savio-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Savio-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Savio-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
-  <img align="center" alt="Savio-Arduino" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg">
-  <img align="center" alt="Savio-Git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-  <img align="center" alt="Savio-Matlab" height="30" width="40" src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png">
-</div>
+> *Obs.: assim que subir cada repositório, basta trocar os links `./nome-do-repo` pelo nome exato do seu repositório.*
 
-<br/>
+---
 
-### 📊 Estatísticas
+### 🛠️ Tecnologias e ferramentas
 
-<div align="left">
-  <a href="https://github.com/savio960">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=savio960&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=savio960&layout=compact&langs_count=7&theme=dracula"/>
-  </a>
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Arduino](https://img.shields.io/badge/Arduino%20%2F%20ESP8266-00979D?style=flat&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+
+---
+
+### 🎓 Formação & foco atual
+- **Engenharia de Energia** — Universidade Federal do Pará (UFPA)
+- **Tecnologia em Análise e Desenvolvimento de Sistemas** — Universidade da Amazônia (UNAMA)
+- **Idiomas:** Português (nativo) | Inglês (avançado)
+- Explorando **automação no Windows, desenvolvimento web front-end e integração entre software e engenharia**.
+
+---
+
+### 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/savio-rosa-b32b64309)
+[![GitHub](https://img.shields.io/badge/GitHub-savio.dev-181717?style=flat&logo=github&logoColor=white)](https://github.com/savio.dev)
