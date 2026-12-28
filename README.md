@@ -1,8 +1,8 @@
 ### 👤 Savio Rosa
 
-**Cursando Engenharia de Energia** ⚡
+**Cursando Engenharia de Energia na UFPA, e Analise e Desenvolvimento de Sistemas na UNAMA**
 
-Me chamo Savio Augusto, sou natural de Belém, Pará. Atualmente, estou cursando Engenharia de Energia na **UFPA** (Universidade Federal do Pará). 
+Me chamo Savio Augusto, sou natural de Belém, Pará. Atualmente, estou cursando Engenharia de Energia na **UFPA** (Universidade Federal do Pará) e Analise e Desenvolvimento de Sistemas na **UNAMA** (Universidade da Amazônia).
 
 Sou apaixonado por inovação no setor elétrico e compartilho meu aprendizado sobre **Energias Renováveis**, **Hidrogênio Verde** e **Ciência de Dados** no meu LinkedIn. Meu foco é unir a engenharia tradicional com tecnologias como Python e IoT para criar soluções sustentáveis.
 
